@@ -10,6 +10,10 @@ Solución de los tres casos de implementación en C# (.NET 8).
 
 Cada caso tiene `Original` (código de la hoja de trabajo) y `Solucion`.
 
+## Informe
+
+El informe en formato APA 7 está en [`Informe/Informe_act02.pdf`](Informe/Informe_act02.pdf).
+
 ## Ejecutar
 
 ```bash
